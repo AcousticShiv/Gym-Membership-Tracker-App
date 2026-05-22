@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell *)",
+      "Bash(mv /d/DCIM/Camera/*.mp4 /d/AllVideos/DCIMCamera/)",
+      "Bash(mv /d/DCIM/.globalTrash/*.mp4 /d/AllVideos/DCIMCamera/)",
+      "Bash(mv /d/Desktop/Downloads/*.mp4 /d/AllVideos/DesktopDownloads/)",
+      "Bash(mv /d/Documents/Captura/*.mp4 /d/AllVideos/Documents/)",
+      "Bash(mv /d/Download/*.mp4 /d/AllVideos/Download/)",
+      "Bash(mv \"/d/Madras 2024\"/*.MOV /d/AllVideos/Madras2024/)",
+      "Bash(mv /d/moto/DCIM/Camera/*.mp4 /d/AllVideos/Moto/)"
+    ]
+  }
+}
